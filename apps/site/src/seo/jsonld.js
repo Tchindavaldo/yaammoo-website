@@ -3,7 +3,7 @@
 // Uniquement des faits verifiables : aucune note, aucun avis. L'app est gratuite
 // sur l'App Store et sur Google Play (verifie sur les deux fiches le 2026-10-12).
 
-import { SITE_URL, SITE_NAME, OG_IMAGE, absoluteUrl } from "./pages.js";
+import { SITE_URL, SITE_NAME, SITE_SHORT_NAME, OG_IMAGE, absoluteUrl } from "./pages.js";
 import { APP_STORE_URL, PLAY_STORE_URL, SUPPORT_EMAIL, SUPPORT_HOURS, WHATSAPP } from "../content/contact.js";
 import { faqs } from "../content/faqs.js";
 
@@ -22,6 +22,7 @@ const SITE_NODES = [
     "@id": ID.website,
     url: `${SITE_URL}/`,
     name: SITE_NAME,
+    alternateName: SITE_SHORT_NAME,
     inLanguage: "fr",
     publisher: { "@id": ID.rauval },
     about: { "@id": ID.app },
@@ -30,6 +31,7 @@ const SITE_NODES = [
     "@type": "Organization",
     "@id": ID.organization,
     name: SITE_NAME,
+    alternateName: SITE_SHORT_NAME,
     url: `${SITE_URL}/`,
     logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png`, width: 1254, height: 1254 },
     email: SUPPORT_EMAIL,
@@ -59,6 +61,7 @@ const SITE_NODES = [
     "@type": "MobileApplication",
     "@id": ID.app,
     name: SITE_NAME,
+    alternateName: SITE_SHORT_NAME,
     description:
       "Application de commande et de livraison locale au Cameroun : repas et produits des restaurants et boutiques de votre quartier, suivi en temps réel, paiement en espèces à la livraison.",
     url: `${SITE_URL}/`,

@@ -13,7 +13,7 @@ propres a la route), sans navigateur. Le dashboard
 |---|---|
 | `src/seo/pages.js` | **Source unique** : `SITE_URL`, `OG_IMAGE`, table `PAGES` (title, description, path, `schemaType`, `noindex`) et `PRERENDER_PAGES` |
 | `src/seo/head.js` | Liste des balises gerees par route ; `renderHead(page)` (chaine HTML, build) et `applyHead(page)` (DOM, navigation) |
-| `src/seo/jsonld.js` | Graphe schema.org : WebSite, Organization Yaammoo, Organization Rauval, MobileApplication + noeud de la page (WebPage / FAQPage) |
+| `src/seo/jsonld.js` | Graphe schema.org : WebSite, Organization Yaammoo Eats, Organization Rauval, MobileApplication + noeud de la page (WebPage / FAQPage) |
 | `src/seo/useSeo.js` | Hook appele en tete de chaque page : `useSeo(PAGES.support)` |
 | `src/content/contact.js` | E-mail support, WhatsApp, horaires, liens App Store et Google Play (pages + JSON-LD) |
 | `src/content/faqs.js` | FAQ de `/support`, reprise a l'identique dans le JSON-LD FAQPage |
@@ -30,11 +30,15 @@ propres a la route), sans navigateur. Le dashboard
 
 | Route | Fichier servi | Title | Indexee |
 |---|---|---|---|
-| `/` | `dist/index.html` | Yaammoo — Livraison de repas et produits au Cameroun | oui |
-| `/support` | `dist/support.html` | Centre d'aide et contact — Yaammoo | oui (JSON-LD FAQPage) |
-| `/privacy` | `dist/privacy.html` | Politique de confidentialité — Yaammoo | oui |
-| `/delete-account` | `dist/delete-account.html` | Suppression de compte — Yaammoo | oui |
-| toute autre URL | `dist/404.html` (statut 404) | Page introuvable — Yaammoo | **non** (`noindex`, pas de canonical) |
+| `/` | `dist/index.html` | Yaammoo Eats — Livraison de repas et produits au Cameroun | oui |
+| `/support` | `dist/support.html` | Centre d'aide et contact — Yaammoo Eats | oui (JSON-LD FAQPage) |
+| `/privacy` | `dist/privacy.html` | Politique de confidentialité — Yaammoo Eats | oui |
+| `/delete-account` | `dist/delete-account.html` | Suppression de compte — Yaammoo Eats | oui |
+| toute autre URL | `dist/404.html` (statut 404) | Page introuvable — Yaammoo Eats | **non** (`noindex`, pas de canonical) |
+
+**Nom affiche** : « Yaammoo Eats » (`SITE_NAME`), identique au nom du compte
+WhatsApp : Meta compare les deux, ne pas les faire diverger. « Yaammoo »
+(`SITE_SHORT_NAME`, JSON-LD `alternateName`) reste le nom de l'app sur les stores.
 
 Balises posees sur chaque page indexable : `<title>`, `description`,
 `robots: index, follow, max-image-preview:large`, `canonical` absolu,

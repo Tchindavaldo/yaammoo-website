@@ -18,7 +18,8 @@ export default function DeleteAccount() {
 
       <p>
         Cette page explique comment demander la suppression de votre compte
-        <strong> Yaammoo</strong> et des données qui y sont associées.
+        <strong> Yaammoo Eats</strong> (application Yaammoo) et des données qui y
+        sont associées.
       </p>
 
       <h2>1. Demander la suppression</h2>
@@ -65,7 +66,7 @@ export default function DeleteAccount() {
       <h2>4. Contact</h2>
       <p>
         Pour toute question relative à la suppression de vos données :<br />
-        <strong>Yaammoo</strong><br />
+        <strong>Yaammoo Eats</strong><br />
         <a href={`mailto:${MAIL}`}>{MAIL}</a>
       </p>
     </DocLayout>

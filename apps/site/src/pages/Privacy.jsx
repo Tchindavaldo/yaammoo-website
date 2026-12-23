@@ -14,7 +14,7 @@ export default function Privacy() {
       <p className="updated">Dernière mise à jour : juin 2025</p>
 
       <p>
-        Yaammoo («&nbsp;nous&nbsp;», «&nbsp;notre&nbsp;») exploite l'application
+        Yaammoo Eats («&nbsp;nous&nbsp;», «&nbsp;notre&nbsp;») exploite l'application
         mobile Yaammoo disponible sur l'App Store. Cette page vous informe de nos
         pratiques concernant la collecte, l'utilisation et la divulgation de vos
         données personnelles lorsque vous utilisez notre service.
@@ -49,7 +49,7 @@ export default function Privacy() {
       <h2>3. Paiement</h2>
       <p>
         Le paiement s'effectue à la livraison — aucune carte bancaire n'est requise.
-        Aucune information bancaire n'est collectée ni stockée par Yaammoo.
+        Aucune information bancaire n'est collectée ni stockée par Yaammoo Eats.
       </p>
 
       <h2>4. Partage des données</h2>
@@ -98,7 +98,7 @@ export default function Privacy() {
       <h2>9. Contact</h2>
       <p>
         Pour toute question relative à cette politique de confidentialité :<br />
-        <strong>Yaammoo</strong><br />
+        <strong>Yaammoo Eats</strong><br />
         <a href={`mailto:${MAIL}`}>{MAIL}</a>
       </p>
     </DocLayout>

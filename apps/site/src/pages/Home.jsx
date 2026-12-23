@@ -57,7 +57,7 @@ export default function Home() {
     <>
       <nav className="nav">
         <Link className="brand" to="/">
-          <img src="/logo-256.png" alt="Yaammoo" className="brand-logo" width="256" height="256" />
+          <img src="/logo-256.png" alt="Yaammoo Eats" className="brand-logo" width="256" height="256" />
         </Link>
         <div className="links">
           <Link to="/support">Support</Link>
@@ -72,8 +72,8 @@ export default function Home() {
           livrée à votre porte
         </h1>
         <p>
-          Commandez vos repas et produits préférés auprès des restaurants et
-          boutiques de votre quartier. Simple, rapide, fiable.
+          Avec Yaammoo Eats, commandez vos repas et produits préférés auprès des
+          restaurants et boutiques de votre quartier. Simple, rapide, fiable.
         </p>
         <div className="store-btns">
           <a className="store-btn" href={APP_STORE_URL}>
@@ -110,7 +110,7 @@ export default function Home() {
 
       <div className="features-bg">
         <div className="features">
-          <h2>Pourquoi Yaammoo ?</h2>
+          <h2>Pourquoi Yaammoo Eats ?</h2>
           <div className="feat-grid">
             {features.map((f) => (
               <div className="feat" key={f.title}>
@@ -126,12 +126,12 @@ export default function Home() {
       </div>
 
       <footer className="footer">
-        <img src="/logo-256.png" alt="Yaammoo" className="footer-logo" width="256" height="256" />
+        <img src="/logo-256.png" alt="Yaammoo Eats" className="footer-logo" width="256" height="256" />
         <div>
           <Link to="/privacy">Politique de confidentialité</Link>
           <Link to="/support">Support</Link>
         </div>
-        <div className="copy">© 2025 Yaammoo. Tous droits réservés. Une application <a href="https://rauval.com" target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline" }}>Rauval</a>.</div>
+        <div className="copy">© 2025 Yaammoo Eats. Tous droits réservés. Une application <a href="https://rauval.com" target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline" }}>Rauval</a>.</div>
       </footer>
     </>
   );

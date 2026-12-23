@@ -1,4 +1,4 @@
-# Yaammoo - https://yaammoo.rauval.com
+# Yaammoo Eats - https://yaammoo.rauval.com
 # Tout le site est public et peut etre explore, y compris par les robots IA.
 
 User-agent: *

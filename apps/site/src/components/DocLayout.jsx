@@ -5,10 +5,10 @@ export default function DocLayout({ title, subtitle, footerLinks, children }) {
     <div className="doc-body">
       <header className="doc-header">
         <Link to="/">
-          <img src="/logo-256.png" alt="Yaammoo" className="doc-header-logo" width="256" height="256" />
+          <img src="/logo-256.png" alt="Yaammoo Eats" className="doc-header-logo" width="256" height="256" />
         </Link>
         <h1>{title}</h1>
-        <p>{subtitle || "Yaammoo — Livraison locale au Cameroun"}</p>
+        <p>{subtitle || "Yaammoo Eats — Livraison locale au Cameroun"}</p>
         <Link className="back" to="/">
           ← Retour à l'accueil
         </Link>
@@ -19,7 +19,7 @@ export default function DocLayout({ title, subtitle, footerLinks, children }) {
       </main>
 
       <footer className="doc-footer">
-        © 2025 Yaammoo · <a href="https://rauval.com" target="_blank" rel="noopener">Rauval</a>
+        © 2025 Yaammoo Eats · <a href="https://rauval.com" target="_blank" rel="noopener">Rauval</a>
         {footerLinks?.map((l) => (
           <span key={l.to}>
             {" · "}

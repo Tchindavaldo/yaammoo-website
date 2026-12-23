@@ -25,8 +25,8 @@ export default function ShopLink() {
 
   return (
     <div className="notfound">
-      <h1>Ouvrir dans Yaammoo</h1>
-      <p>Installez l'application Yaammoo pour voir cette boutique, puis scannez à nouveau le QR code.</p>
+      <h1>Ouvrir dans Yaammoo Eats</h1>
+      <p>Installez l'application Yaammoo Eats pour voir cette boutique, puis scannez à nouveau le QR code.</p>
       <a className="store-btn" href={APP_STORE_URL} style={{ background: "var(--orange)" }}>
         App Store
       </a>
